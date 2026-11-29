@@ -1,203 +1,105 @@
 {
-  "forecast_date": "2026년 11월 27일",
-  "generated_at": "2026-11-27T14:35:57.379205+09:00",
-  "market_context": "2026년 11월 27일 장 개장 전, 국내 증시는 전일 미국 시장의 추수감사절 휴장 속에서도 과대 낙폭 인식에 따른 저가 매수세 유입과 미국 선물 시장의 긍정적인 흐름에 힘입어 상승 출발할 것으로 전망됩니다. 외국인 투자자의 매도세 지속과 환율 변동성, 반도체 대형주의 주가 흐름이 시장의 방향성을 결정할 주요 변수로 작용할 것으로 보입니다. 한국은행의 기준금리 인상(3.25%)은 향후 추가 금리 인상 가능성을 시사하며 시장의 새로운 변수로 떠올랐습니다.",
-  "us_market_summary": "전일 미국 증시는 추수감사절 휴장 직전 AI 주식 투매 현상을 겪었으나 장중 저가 매수세가 유입되며 낙폭을 줄이는 모습을 보였습니다. 다우 지수는 상승 마감했으며, S&P 500 내 7개 섹터가 상승 마감하며 저가 매수세가 유입되었습니다.",
+  "forecast_date": "2026년 11월 30일",
+  "generated_at": "2026-11-30T07:35:40.611152+09:00",
+  "market_context": "2026년 11월 30일 한국 주식시장은 미국 기술주의 강한 반등세에 힘입어 긍정적인 출발이 예상되나, CNN Fear & Greed Index의 '극도의 공포'와 VIX 지수 유지 등 시장 전반의 불안 심리는 여전히 높습니다. 11월 마지막 거래일, MSCI 지수 리밸런싱, 한국은행 금리 인상 결정 등 여러 불확실성 요인들이 상존하여 장중 높은 변동성에 대비해야 합니다.",
+  "us_market_summary": "미국 증시는 필라델피아 반도체 지수의 급등(+4.69%)과 AI 관련주의 회복에 힘입어 기술주 중심의 강세를 보였습니다. 미국 3분기 GDP 성장률 호조는 경기 회복 기대감을 높였습니다.",
   "news_sources": [
     {
-      "title": "Attention Required!",
-      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBe88dwhEm97Ro-AM5b4WEpyTnfkGMYI9c3kXzzxA72bafbigJwteMDnEwBBRw36XTckAZnKNPMtEb0CQUKQtKvZg7a6YtUMKdlyr_9Iu7CDDCeHLsUOWBVeTiGkAInZ4rgUgeZUzv7SOfRxf6AswW48gCXa_shDFthmWmWWteMDCCOgmExtryhCjYt0lrhroWJ1NIbmVKy9gUPdEIcwN0pVw7MOq-sChEXFaKterNAgFIRcYq-ZB1NGkPhYXUeg-ryZqgPZavdaGoeEpLJX8OXsmuQWxZT4e8N4oTgDnBvM_7-PD60R45NqDj981tXFJfRXrl3RpDm6HReBdefDxhP5s4r9rc1avi0IVttXNxSrJA5rI0jLoSNA=="
+      "title": "개미 10명 중 7명 손실 폭탄 맞고도…“1년 뒤엔 오른다” 반등 기대감",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoHVAwFYA59OK3t7QoY5efxjkCktCx7JgRCFvjLOJqgtHSOSBH4tv48SCSO3MJBYKGF0eD05jt90LjPITNZMzpL8e_7tzz_lQ2HbOuoe_4bASdiXJKJs8tmuvpVFC3yMekNYpzGol4M2hU"
+    },
+    {
+      "title": "이데일리ON",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5dOlmv6X0OXE7eoYw-Fgr2Wq2SOKrGAKihhfNiN9yVnx44Nx1B5l4tDbuORMDRHK3AoimAdT7IAL0Cf-cPwYVhdvv4hp72m7iPC2k1bOVtisfylckG0YzMExmwwhkH34oar7wtrH0VWmOqxCUJMS__LU="
+    },
+    {
+      "title": "youtube.com",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5cz6m4nmLE4Tfh-vOuWQcDTZiPpNPeNb7buSmUpRNBHMCXPABTvFQxlK_fgF8AGom0fIhKq6DJ0ZwsJ2508ORvPVuZWajF-k0ZyFWUJVBsElpazvM7Jx2hw8JySpdAdyPJgEnOg=="
+    },
+    {
+      "title": "tradingkey.com",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfg6SLnDLftKSKyQzVALJXmnDVG2EsZF3ePzczea5Z63GsscGKS9VKwPr7rt19RsuRYm7Ay3cKHvO6K-BVRHdELx6jEJISJunBV-6jCHr4zVOVLVx8T2aTZr2hXPrG503wTomPcFd-V5qk84Z9y2pHy_gU_hf-9ZXyFfawZiLC-R8m5sfjkDZ8QyiuCooAmw=="
+    },
+    {
+      "title": "jabon.co.kr",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXvOtxsooeNxJNByfFNQhS6yH_HFUef8ytWQopZk_JJ5qgA8euXGxLNxP51GZGK7Rj-y4PcCz13MO4-eZ4wzsdNnra1UlHZIm4YsNuOLd3QhKTB4aZObhLxkDZmZSds8htCY6DhWYPV9RM4QAQuAo6a03N"
+    },
+    {
+      "title": "한국증시 전망, 삼성전자·SK하이닉스 반등 이어갈까…코스피 5000선 도전 | 김윤교 기자",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGULD3rujvouPhr3N_MErxfom7E2E1t6OT3lkJB9Bz9937SkbOCXCaIUav0xSrE-xuBSnJhDrBis98ZFuftWAdmDvm6Cc4mex1tp4L1qL38MDS0BzKM8baB_GKZoMC3RUk_u4PVQd9HTvdXz2GmS5euqgS4vHdf20pyOU="
+    },
+    {
+      "title": "‘증안펀드·젠슨 황 청문회’ 변수…코스피 5000선 탈환 갈림길 [주간 증시 전망]",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFashiBmgpPNX8DLAxBzi28rQr0YFm7JzVBPKj9mp2zcHPMwjJ-RfdAyzEXt6q4zA5uJUo4I20MoQknn-d0M7MI4I6QqCyyKYb1r3_Y1t3Ou2IqOqHpwSFPv08PAo86FYie"
+    },
+    {
+      "title": "젠슨 황 한마디에 또 출렁?…오천피 회복 여부 가를 변수",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_HbaQvFPfIsDC2NpA_ru8ATcb-fc9VG79TFVSeRBfVpu9zLLU6rYeN74VvxIPuavheC7Gj5tU-zFPQpbrjQ2ndGtPGp_ke3Xj5NxV_VFVxGPV_NYYZ-q8eQ9FgP1uLtvvHqrqWX9yT24="
+    },
+    {
+      "title": "■11월 11일 (수) 경제 캘린더",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFp8tVtO6xDJYEAmv_wG8P4jxHLcUnEFNE-P1mYyDW5cUwGXWWwbn5MtLrssEcSVu0sDQM7HpPewn1u3RGe6gdymwr64aEOwJJgLK3wtCIje_JvV2CBpsNQBB7v0u01RvHuS3DkvrVnUq5Nko0="
     },
     {
       "title": "einfomax.co.kr",
-      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGk1-8a7SdP4yRMNXYRJuRVmW05RXIGlzGl8Ca-vA4a_krjKgnaANWyVmRxU_pw1FOegVcx-RCPqi1ml93ekiqoNlk8vtVoHOmKApo_AWv3F2sZB9x3gnJFOceMW0EnPxfJMBiRLY6hVSImMVTKu3BcVJCRlP4Kcfy4cw=="
-    },
-    {
-      "title": "[美증시] 오늘 추수감사절 전면 휴장…내일은 단축거래",
-      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4BXV33FdFaFj9qILl8QNaii_oJZraYkN4w8-pBWyPoLsFZqD-NJgke-_uITgbcONcYP-pWaiCXyx-8sCBIKxc1Ebxm1fBhD11UzYhoLQ6zw2kVEciefNrtJB5zO-4LX2wf25r9A=="
-    },
-    {
-      "title": "美 금융시장 26일 '추수감사절'로 휴장…27일은 조기폐장",
-      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5LBsM0fqKEHnsv_-MIQSgiBQ_t8Lh1-q8W8RmHE1O8W3kU_FDWa7mQArEZZ2h2rJ6cMuu9VoBJ3_CJR1dIPNNtYL3Ya7dW16By4O6giLqtRKzCe1-83WwvIQQdSlUOPwGgBgF"
-    },
-    {
-      "title": "미국증시 휴장일, 추수감사절로 휴장…27일 개장시간과 28일 새벽 3시 조기 폐장 확인하세요 > 뉴스",
-      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpqokViT6_FpHFp0jWvzUQzBK97aTdmWIjurTQ4iFAG81_YlDwbh6c5SiWIlLcKNTdr7v-LSlo6DUwl1n3dB5KUshnxItj24JFy7tb0ptpQPGcPV8fhBqvPZL8Emfrgpax73kfXlCY-jnwGKZTSX-GmabGKZOwmbLKfv4TTKaT9CRPNg=="
-    },
-    {
-      "title": "증시는 폭락했는데, 연준은 금리 올린다?[11/23~27 투자캘린더]｜Global Money Club",
-      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0d8N_iInTg9T29WmtgDt06jn0ApU0jT2rjqysoh8KVXUJKzVRwT0QuqGgKL3k9f0oMIxMwLcBERmT81RHmDx7cs6Rjskpydw23al5uCwR0RcAz5CpM80iJ5DZOQn7tP2WNshKRTs63Rc4"
-    },
-    {
-      "title": "[미국 증시] 美 주식 11월 26일 휴장일, 왜?…뉴욕증시 언제 재개되나",
-      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcnwA2wzu8Cn3zEH1WBIjhMDykFMbrWjQO17yWWRIPP26pQoGE6g3HQbr_M_6gIxeCf3p6m3p4fCnIPzWMhL_WoeMeyhvIkQr9eQX_5-TW6MKtEGkS96sWPTcRl8PzUN6ju4FqgpSP53FAItp6mFaLMMQWMQ=="
-    },
-    {
-      "title": "AI 불안 속 美 증시 혼조 마감…관세·긴축 부담 여전",
-      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMIVMNQR27Gr5iLznNuPtLowHR4f1x_FNCBVERZUMGr9ENyWE5zk1P-QyCwUpcKKzWX73unDcpRgpZWi7Q_f4UHAjnr7UUTMwmfUWPBMLuUl9F9Oi1a3mys8qxR8hPYbcJzY3-Z15-ShIwKFn7FGQaWYBlmFSkD13FrHbK"
-    },
-    {
-      "title": "[GAM] 애브비 300달러 돌파 ① 린버크 FDA 백반증 승인에 신고가 행진",
-      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFL7ZnITO4pn_T4s4Lsk4SjveNBBgHuuZGzN6Le4iPMjaoRJ-5pDR9aqwMCJ-3MBJYCOb0dwTZxOgGCXOIuSEiHzxXtwONo0A6CShiwjYn1TxUUwBdSAkCLBpzfIgqY2vnjiwMi_jylJVc="
-    },
-    {
-      "title": "One moment, please...",
-      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHamog2VkQErqgv1QeGZlDrQO7l-hO4k7SsNpkICFbD-G9J_6M4CkZ-z7KyP6YiBF-ZMrv6ii7oHhO6n9FuF9UpxBmDcRrJ45UsxCI_ECfltoDszy1UChGFSYs_Yg8dMZH0p0gnE9O0xLZSk-kxqf7SDGtn_xeI4OKKUJBMRA=="
-    },
-    {
-      "title": "[KFT 모닝 브리프] 2026.11.27 — 오늘 꼭 알아야 할 국내외 경제뉴스",
-      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGK7koqPm7YJfK7KVP6BPpZRs6xGhLBD4nBSuinz4Z0boTbE39h9X3ru-gw8SfUktZ5qzU7QjTN1AG7aNV1VTq2fWIiWUtBDyZaIk35KkdBmRS0jhg6UuvJC4biS_GLk-3q9yG9Y8oBRVVmYv0s7hq6HQ1PaGbAW1F-Y4nJ_7lP6w=="
-    },
-    {
-      "title": "bae-min.com",
-      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwHanz17sZ4MIoCBKx1IeQMMmZ5siyNT2KBSHFemCVC4v6eRxw0sugz1nifX0QfayQtCWHYAiwOGu2SrWgxQMUAYelG7_6eNCNhNF2Rq37jTEYJ6PgwZt87o4591qpRJqlwrmUpV8YKeVKvt4EAsduZ7cZByxQq_mR4kTunB-8SNGwVhr2XpVN8iMLDoLLwfzxBCl5Nd-AUT5Cnw4E_PxSokErdCt3Z7LC2bNCbkxxF_dnNdRnZgZPD9pExYh0ZxRFoc4Ce9W-OOBPz7Wd6kOBzuhPaz6kHvqvz2Koxpr-orNFnQVMYYrHz_SCjMrObBl_WZxLIgpTLM7q2qqWeZ9pLKSy4ZXMDu4iS9uFN-lpv2ok6Tg37wBNmj2KeDsafEN3g3A_QkBGjkFQuMh-cTMHl3oB1TpMI9GpJS_BJ0_OGxrz4Fg2GgZOA5irte5_MycpT8hagDalQB6n0CZmD5GnJD68vLZQao6onK0ypCvNChb2aA55_GrGQsI25QMzgMM2p-UTLgv3qssXN54Ji6Nkp3KjQsrxSctF06lvm629XOcU8a6numkjplYme0OOALCThslR13w="
-    },
-    {
-      "title": "[아침 경제 브리핑] 11월 27일…한은 금리 인상·성장률 상향·홈플러스 휴업 外 : 경제 : 재경일보",
-      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEX82jvR_4N_0WKrvv57k2e5iommoMHlXYqmh5QisBnnTeHYEHvWBWLBRL7AN0sN31zuFgyIz4LG4SbhNwf7rLvwkKH96TueWR8jyV5sKIwTZF2Wq58PDPF0jveMDCF"
-    },
-    {
-      "title": "“내년 성장률 2.9→4.1%” 한은, 전망치 대폭 올려｜동아일보",
-      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEH6TMGS6d6G_hUCqPpMg5SpYg-ZnMj5KCl334l46ymRTVDtok5UzUTPGOgGiIfp0EI1dYWXYuJHEi7yuxAM_iM01xuReVGL_XLP_XwdcaS23W-9-mjQwZB3NNfiG8f-SRj1h10gROzvHpHFN78j_9s8bYueUyUf96kX7RVBX4="
-    },
-    {
-      "title": "Just a moment...",
-      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-HFBEYUJ04qzujpxm4zHEi71inPVF-cLVuU9mnb63XK8aTIoH0yeGRvi65oLsIQ8BlliAoT5S76u-1vF5h00t96cjegH9C0jMTU1UB_J3c9FRvFKKPWHS-lc7aTfxYuKU8Dk="
-    },
-    {
-      "title": "[리포트 브리핑]SK텔레콤, '2027년 전망' 목표가 140,000원",
-      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9dIHsH-nH-9Mcm8eG1b9fgkejNdCB8bvP2BVEMXLT66X49ZLKCiLosgqcT3lexsCeyuK4zA6TtYkGaj1Pim_GGwkKNXUMiGAoCJ85S7wus9QX2bfT6toCee9vBrP_PFiEY-MeGEscr6w="
-    },
-    {
-      "title": "증안펀드 10.7조→20조 이상 확대 검토…출자 협의 증권사에 NH證 추가-인베스트조선",
-      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYjeaw2MNa6rCXni4xvyw1InHQG6Yp3YEVNzBkb5q-Cr3cH359zW2UHaEpxAz-w3RrZ5cU5TvW9xpGevt4hSFw5T-dzCfhOU78XFWBoHec6lV9uwH0OYyfDVcaaBUWEE-UZq39jqyhMU1DDsbJt5_Y3JorXSJ99p_5FwcqUVMp8IeC4ZBauCmr"
-    },
-    {
-      "title": "2026년 12월 경제일정｜미국 금리·고용·물가와 연말정산",
-      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqp4JW1AWWJ93QZtI8eZBQkFt9RLIRNIM-2oKEkJ-zSCpTaxSxbhuBd6W6dJ088lfOG-4BmXtV2v6skk0yN2XEnHetBkvMBKz8qktPfswGhdN2qFTr9uLGf-Kvww1K_HWtWA2Kd3wIbLCQaPkWyycbiVxK"
-    },
-    {
-      "title": "2026년 12월 증시 일정 · 캘린더",
-      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvEmq9DnIJttJWjvTiPz9mx_qJJ9hybLaQIUz4fPqX8BMNEvgILZMtckSiW_bkuHMQV1bjoEoZhnfmt9m05IoUAnDde_IpAM0VOfKMnJSml1zx_qILPwtFWnpa5P61mw=="
-    },
-    {
-      "title": "역대 최대 규모 '컴업(COMEUP) 2026'의 시작을 알리다 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
-      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_04V0hexA59hLb9V-t9UQZJMt8Hpn2FePDaETChQ9pfhV2SGJNqx_fak6Kt2cIBZv3YXQnMXT_cJR9fBYcJF7K4TaQ-aDD7Patfwuf9BVsD42k76c8iNEucvamAK2T8c4tf7l59k53ghgXAz4b1eYQYGyz0WxvrPadEDM-nWFizQepRPAnKM1CTwqZzL0ARUCFDo85A=="
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLkVBI46MOzgONSG0GNPb4aNJkptcqtcieRR5VQn_-szMUuX54iqBwZv7yyrhNTF33i5Vm46n1qwGsI_arYzKSGVHOO6b0E1XkR1i9boYANAMxMqYkN6M_MZDoW-u8lGdHwXyxCRPW0J7Lsm8BhKf7xzJM0cRvMMJzvg=="
     }
   ],
   "today": [
     {
-      "theme_name": "반도체/AI",
-      "description": "미국 AI 시장의 변동성 완화와 국내 대형 반도체주 및 장비주로의 강한 수급 유입으로 상승 모멘텀이 지속될 것으로 예상됩니다.",
-      "catalyst": "미국 AI 시장 변동성 완화 및 저가 매수 유입, 한국 반도체 수출 호조 및 AI 연계 성장, 국내 대형주 및 장비주 강세",
+      "theme_name": "반도체",
+      "description": "미국 증시의 기술주 및 반도체 섹터 강세와 국내 대형 반도체주의 추가 반등 기대감, 외국인/기관 순매수 유입으로 오늘 시장에서 가장 강력한 상승 모멘텀을 보일 것으로 예상됩니다.",
+      "catalyst": "미국 필라델피아 반도체 지수 급등 및 국내 반도체 대형주 수급 개선",
       "confidence": "높음",
       "leader_stocks": [
         {
           "priority": 1,
           "name": "삼성전자",
           "code": "005930",
-          "reason": "전일 코스피 거래대금 2위, +4.14% 상승, 외국인/기관 동반 순매수. 국내 증시의 핵심 종목으로 반도체 업황 개선의 직접적인 수혜가 예상됩니다.",
+          "reason": "전일 거래대금 2위(2.4조원), 외국인 순매수, 기관 2일 연속 순매수",
           "data_verified": true
         },
         {
           "priority": 2,
           "name": "주성엔지니어링",
           "code": "036930",
-          "reason": "전일 코스피 거래대금 상위, +12.39% 급등, 외국인/기관 동반 2일 연속 순매수. 반도체 장비 분야의 대표주로, AI 반도체 투자 확대의 수혜가 기대됩니다.",
+          "reason": "전일 +14.07% 급등, 외국인/기관 동반 2일 연속 순매수",
           "data_verified": true
         },
         {
           "priority": 3,
           "name": "SK하이닉스",
           "code": "000660",
-          "reason": "전일 코스피 거래대금 1위, +4.46% 상승, 외국인 2일 연속 순매수. 반도체 대형주로서 시장의 반등을 주도할 가능성이 높습니다.",
+          "reason": "전일 거래대금 최상위(3.2조원), 외국인 2일 연속 순매수",
           "data_verified": true
         }
       ]
     },
     {
-      "theme_name": "로봇",
-      "description": "전일 및 장중 확인된 로봇 관련주들의 폭발적인 수급과 주가 상승 모멘텀이 이어지며 강세를 보일 것으로 예상됩니다.",
-      "catalyst": "강력한 시장 수급 및 거래대금, AI 기술과의 시너지",
+      "theme_name": "AI/소프트웨어 (로봇 포함)",
+      "description": "미국 증시 AI 관련주 반등, 블랙프라이데이 온라인 매출에서 AI 기여도 증가, 젠슨 황 엔비디아 CEO 청문회 예정 등 AI 산업에 대한 긍정적 기대감으로 강한 상승세를 보일 것으로 예상됩니다.",
+      "catalyst": "미국 AI 관련주 반등 및 엔비디아 CEO 청문회 기대감",
       "confidence": "높음",
       "leader_stocks": [
         {
           "priority": 1,
-          "name": "로보티즈",
-          "code": "108490",
-          "reason": "전일 코스피 거래대금 상위, +6.77% 상승, 외국인/기관 동반 순매수, 기관 5일 연속 순매수. 서비스 로봇 및 로봇 부품 전문 기업으로, 꾸준한 수급 유입이 강점입니다.",
-          "data_verified": true
-        },
-        {
-          "priority": 2,
           "name": "레인보우로보틱스",
           "code": "277810",
-          "reason": "전일 코스피 거래대금 상위, +10.71% 상승, 기관 11일 연속 순매수. 국내 로봇 산업을 대표하는 종목으로, 시장의 강력한 모멘텀을 이끌고 있습니다.",
-          "data_verified": true
-        },
-        {
-          "priority": 3,
-          "name": "코스모로보틱스",
-          "code": "439960",
-          "reason": "장중 실시간 수급에서 +30.00% 상한가, 외국인 대량 순매수. 단기적으로 매우 강한 상승 모멘텀을 보이고 있습니다.",
-          "data_verified": true
-        }
-      ]
-    },
-    {
-      "theme_name": "바이오/제약",
-      "description": "전일 및 장중 확인된 바이오/제약 관련 개별 종목들의 강한 수급과 주가 상승 모멘텀이 이어질 가능성이 높습니다.",
-      "catalyst": "개별 기업의 강한 수급 및 주가 상승, 시장 불안정 속 방어적/성장적 성격",
-      "confidence": "보통",
-      "leader_stocks": [
-        {
-          "priority": 1,
-          "name": "SK바이오팜",
-          "code": "326030",
-          "reason": "전일 코스닥 거래대금 상위, +9.06% 상승, 기관 11일 연속 순매수. 바이오 대형주로서 기관의 꾸준한 매수세가 돋보입니다.",
+          "reason": "전일 +13.06% 급등, 기관 11일 연속 순매수",
           "data_verified": true
         },
         {
           "priority": 2,
-          "name": "큐리언트",
-          "code": "115180",
-          "reason": "장중 실시간 수급에서 +30.00% 상한가, 외국인/기관 동반 순매수. 단기적으로 강력한 매수세가 집중되고 있습니다.",
+          "name": "로보티즈",
+          "code": "108490",
+          "reason": "전일 +8.20% 상승, 기관 5일 연속 순매수",
           "data_verified": true
         },
         {
           "priority": 3,
-          "name": "에이비엘바이오",
-          "code": "298380",
-          "reason": "장중 실시간 수급에서 +22.73% 상승, 기관 대량 순매수, 장중 모멘텀 급등 전환. 기술 개발 및 임상 관련 기대감이 반영될 수 있습니다.",
-          "data_verified": true
-        }
-      ]
-    },
-    {
-      "theme_name": "2차전지/소재",
-      "description": "전일 대형주 및 장중 소재 기업들의 수급 개선이 확인됨에 따라 낙폭 과대 인식에 따른 기술적 반등이 이어질 것으로 예상됩니다.",
-      "catalyst": "낙폭 과대 인식에 따른 저가 매수세 유입, 국내 주요 기업 수급 개선, 글로벌 전기차 시장 성장 기대감",
-      "confidence": "보통",
-      "leader_stocks": [
-        {
-          "priority": 1,
-          "name": "삼성SDI",
-          "code": "006400",
-          "reason": "전일 코스피 거래대금 상위, +7.78% 상승, 외국인/기관 동반 순매수, 기관 2일 연속 순매수. 국내 대표 2차전지 기업으로, 시장 반등 시 주도적인 역할을 할 수 있습니다.",
-          "data_verified": true
-        },
-        {
-          "priority": 2,
-          "name": "레이크머티리얼즈",
-          "code": "281740",
-          "reason": "장중 실시간 수급에서 +18.12% 상승, 외국인/기관 동반 순매수. 2차전지 소재 분야에서 강한 수급을 동반하며 주목받고 있습니다.",
-          "data_verified": true
-        },
-        {
-          "priority": 3,
-          "name": "엔켐",
-          "code": "348370",
-          "reason": "장중 실시간 수급에서 +29.95% 상한가, 외국인 순매수. 전해액 등 2차전지 핵심 소재 기업으로, 단기적인 강세가 두드러집니다.",
+          "name": "안랩",
+          "code": "053800",
+          "reason": "전일 +5.11% 상승, 기관 7일 연속 순매수",
           "data_verified": true
         }
       ]
@@ -205,94 +107,156 @@
   ],
   "short_term": [
     {
-      "theme_name": "배당주",
-      "description": "12월은 연말 배당 시즌을 앞두고 배당주에 대한 관심이 높아지는 시기입니다. 12월 30일이 2026년 마지막 거래일이자 배당 기준일이므로, 안정적인 배당 수익을 기대할 수 있는 기업들에 대한 매력이 부각될 것입니다. 시장의 불확실성이 높은 상황에서 배당주는 방어적 투자처로 주목받을 수 있습니다.",
-      "catalyst": "연말 배당 시즌 도래 및 배당 기준일 임박",
-      "confidence": "높음",
-      "target_period": "1개월 이내",
+      "theme_name": "2차전지/전력설비",
+      "description": "글로벌 전기차 시장 성장 및 LFP 양극재, 전력망 밸류체인 구축 기대감과 주요 종목의 기관 순매수가 단기 모멘텀을 제공할 수 있습니다. 다만, 과거 실패 테마 경고로 높은 변동성에 유의해야 합니다.",
+      "catalyst": "글로벌 전기차 시장 성장 및 LFP 양극재, 전력망 밸류체인 구축 기대감",
+      "confidence": "보통",
+      "target_period": "이번주",
       "leader_stocks": [
         {
           "priority": 1,
-          "name": "삼성전자",
-          "code": "005930",
-          "reason": "대규모 배당 지급 계획",
+          "name": "삼성SDI",
+          "code": "006400",
+          "reason": "전일 +8.13% 상승, 기관 2일 연속 순매수",
           "data_verified": true
         },
         {
           "priority": 2,
-          "name": "KB금융",
-          "code": "105560",
-          "reason": "고배당 정책을 유지하는 금융 대장주",
-          "data_verified": true
-        },
-        {
-          "priority": 3,
-          "name": "SK하이닉스",
-          "code": "000660",
-          "reason": "대규모 주주환원 계획 (배당 포함 가능성)",
+          "name": "LG에너지솔루션",
+          "code": "373220",
+          "reason": "전일 +4.30% 상승, 기관 5일 연속 순매수",
           "data_verified": true
         }
       ]
     },
     {
-      "theme_name": "기술 성장주 (스타트업/벤처 투자 관련)",
-      "description": "12월 9일부터 11일까지 개최되는 '컴업(COMEUP) 2026'은 글로벌 스타트업 축제로, 스타트업 생태계 활성화 및 벤처 투자 관련 테마에 긍정적인 영향을 줄 수 있습니다. 특히 AI, 반도체, 로봇 등 첨단 기술 분야 스타트업들이 주목받으며 관련 투자사나 기술 협력 기업들이 수혜를 입을 가능성이 있습니다.",
-      "catalyst": "글로벌 스타트업 축제 '컴업 2026' 개최",
-      "confidence": "보통",
-      "target_period": "1개월 이내",
+      "theme_name": "바이오/제약",
+      "description": "코로나19 재확산 우려 및 개별 기업 실적 개선, 신사업 기대감이 단기적인 이슈성 움직임을 만들 수 있습니다. 그러나 과거 실패 테마 경고로 인해 지속 가능성에 대한 신중한 접근이 필요합니다.",
+      "catalyst": "코로나19 재확산 우려 및 개별 기업 신사업 기대감",
+      "confidence": "낮음",
+      "target_period": "이번주",
       "leader_stocks": [
         {
           "priority": 1,
-          "name": "미래에셋벤처투자",
-          "code": "100790",
-          "reason": "벤처캐피탈 대표주",
+          "name": "디앤디파마텍",
+          "code": "347850",
+          "reason": "전일 +16.32% 급등, 기관 4일 연속 순매수",
           "data_verified": true
         },
         {
           "priority": 2,
-          "name": "SBI인베스트먼트",
-          "code": "019550",
-          "reason": "벤처캐피탈 대표주",
+          "name": "SK바이오팜",
+          "code": "326030",
+          "reason": "전일 +7.85% 상승, 기관 11일 연속 순매수",
           "data_verified": true
+        }
+      ]
+    },
+    {
+      "theme_name": "시장 안정화 관련주",
+      "description": "금융당국의 증시안정펀드(증안펀드) 규모 증액 논의로 시장 전반의 하방 경직성 확보 및 투자 심리 안정 기대감이 형성될 수 있습니다.",
+      "catalyst": "금융당국의 증시안정펀드 20조원 이상 증액 논의",
+      "confidence": "낮음",
+      "target_period": "이번주",
+      "leader_stocks": [
+        {
+          "priority": 1,
+          "name": "미래에셋증권",
+          "code": "006800",
+          "reason": "대표적인 대형 증권사로 시장 안정화 정책의 수혜 기대",
+          "data_verified": false
         },
         {
-          "priority": 3,
-          "name": "에이티넘인베스트",
-          "code": "021080",
-          "reason": "벤처캐피탈 대표주",
-          "data_verified": true
+          "priority": 2,
+          "name": "한국투자증권",
+          "code": "005940",
+          "reason": "대형 증권사로서 시장 안정화 정책의 수혜 기대",
+          "data_verified": false
+        }
+      ]
+    },
+    {
+      "theme_name": "건설/부동산",
+      "description": "국토부 장관의 도심복합사업 현장 방문 일정과 정부의 부동산 시장 안정화 및 공급 확대 정책 기대감으로 단기적인 관심이 예상됩니다.",
+      "catalyst": "국토부 장관의 도심복합사업 현장 방문 및 정부 부동산 정책 기대감",
+      "confidence": "낮음",
+      "target_period": "2~3일",
+      "leader_stocks": [
+        {
+          "priority": 1,
+          "name": "현대건설",
+          "code": "000720",
+          "reason": "대형 건설사로 정부 정책 수혜 기대",
+          "data_verified": false
+        },
+        {
+          "priority": 2,
+          "name": "GS건설",
+          "code": "006360",
+          "reason": "대형 건설사로서 테마 대표성 보유",
+          "data_verified": false
         }
       ]
     }
   ],
   "long_term": [
     {
-      "theme_name": "거시경제 민감주",
-      "description": "12월 초 발표될 미국 11월 고용보고서, 12월 10일 미국 연방공개시장위원회(FOMC) 금리 결정 및 11월 소비자물가지수(CPI) 발표는 글로벌 유동성 및 금리 향방에 결정적인 영향을 미칠 것입니다. 인플레이션과 긴축 기조가 강화될 경우 성장주나 부채 부담이 큰 기업들은 부정적인 영향을, 물가 안정 시그널이 나타나면 금리 인상 속도 조절 기대감에 성장주가 반등할 여지가 있습니다.",
-      "catalyst": "미국 고용보고서, CPI, FOMC 금리 결정 발표",
+      "theme_name": "반도체",
+      "description": "AI, 5G, 자율주행 등 미래 산업의 핵심 동력으로서 반도체 수요의 구조적 성장이 지속될 것이며, 메모리 반도체 업황 회복 및 비메모리 반도체 경쟁력 강화 노력이 장기적인 성장 동력이 될 것입니다.",
+      "catalyst": "AI, 5G, 자율주행 등 미래 산업의 핵심 동력으로서 반도체 수요의 구조적 성장",
       "confidence": "높음",
       "target_period": "1개월 이내",
       "leader_stocks": [
         {
           "priority": 1,
-          "name": "KB금융",
-          "code": "105560",
-          "reason": "금리 인상 수혜주로 꼽히는 은행 대표주",
-          "data_verified": true
+          "name": "삼성전자",
+          "code": "005930",
+          "reason": "글로벌 메모리 및 파운드리 선두 주자로서 장기 성장 기대",
+          "data_verified": false
         },
         {
           "priority": 2,
-          "name": "삼성전자",
-          "code": "005930",
-          "reason": "글로벌 경기 및 금리 변동에 민감한 대표 성장주",
-          "data_verified": true
+          "name": "한미반도체",
+          "code": "042700",
+          "reason": "HBM 제조 필수 장비 공급 기업으로 반도체 산업 성장의 핵심 수혜주",
+          "data_verified": false
         },
         {
           "priority": 3,
-          "name": "삼성생명",
-          "code": "032830",
-          "reason": "금리 인상 수혜주로 꼽히는 보험 대표주",
-          "data_verified": true
+          "name": "SK하이닉스",
+          "code": "000660",
+          "reason": "고대역폭 메모리(HBM) 등 차세대 메모리 기술 선도로 장기 성장 기대",
+          "data_verified": false
+        }
+      ]
+    },
+    {
+      "theme_name": "AI/소프트웨어 (로봇 포함)",
+      "description": "인공지능 기술의 급속한 발전과 다양한 산업 분야로의 확산, AI 기반 솔루션 및 서비스 시장의 폭발적인 성장, 정부의 AI 산업 육성 정책 지속으로 장기적인 성장 잠재력이 매우 높습니다.",
+      "catalyst": "인공지능 기술의 급속한 발전과 다양한 산업 분야로의 확산 및 정부 정책 지원",
+      "confidence": "높음",
+      "target_period": "1개월 이내",
+      "leader_stocks": [
+        {
+          "priority": 1,
+          "name": "두산로보틱스",
+          "code": "454910",
+          "reason": "협동 로봇 시장의 선두 주자로서 로봇 산업 성장의 핵심 수혜주",
+          "data_verified": false
+        },
+        {
+          "priority": 2,
+          "name": "네이버",
+          "code": "035420",
+          "reason": "국내 대표 AI 기술 기업 및 플랫폼으로서 AI 기반 서비스 확장 기대",
+          "data_verified": false
+        },
+        {
+          "priority": 3,
+          "name": "카카오",
+          "code": "035720",
+          "reason": "AI 기반 서비스 확장 및 플랫폼 경쟁력 강화를 통한 장기 성장 기대",
+          "data_verified": false
         }
       ]
     }
