@@ -1,0 +1,271 @@
+{
+  "forecast_date": "2026년 11월 30일",
+  "generated_at": "2026-11-30T10:34:22.265504+09:00",
+  "market_context": "오늘은 2026년 11월 30일 장 개장 전입니다. 전일 미국 증시는 기술주와 반도체 섹터의 강력한 반등에 힘입어 상승 마감했으며, 국내 증시 또한 외국인과 기관의 순매수세에 힘입어 반등했습니다. AI 관련 소비 증가와 증시 안정화 대책 논의가 시장의 주요 관심사입니다.",
+  "us_market_summary": "11월 29일(실제 거래일 11월 27일) 미국 증시는 S&P500 +1.60%, NASDAQ +2.31%, 필라델피아 반도체 지수(SOXX) +4.76%로 기술주 및 반도체 섹터가 강세를 보였습니다. 3분기 GDP 호조, 기술적 과매도 해소, 블랙프라이데이 온라인 소비 증가(특히 AI 기반 쇼핑객 2배 증가), 엔비디아 등 AI 관련주의 반등이 주요 상승 요인입니다.",
+  "news_sources": [
+    {
+      "title": "개미 10명 중 7명 손실 폭탄 맞고도…“1년 뒤엔 오른다” 반등 기대감",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoHVAwFYA59OK3t7QoY5efxjkCktCx7JgRCFvjLOJqgtHSOSBH4tv48SCSO3MJBYKGF0eD05jt90LjPITNZMzpL8e_7tzz_lQ2HbOuoe_4bASdiXJKJs8tmuvpVFC3yMekNYpzGol4M2hU"
+    },
+    {
+      "title": "이데일리ON",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5dOlmv6X0OXE7eoYw-Fgr2Wq2SOKrGAKihhfNiN9yVnx44Nx1B5l4tDbuORMDRHK3AoimAdT7IAL0Cf-cPwYVhdvv4hp72m7iPC2k1bOVtisfylckG0YzMExmwwhkH34oar7wtrH0VWmOqxCUJMS__LU="
+    },
+    {
+      "title": "youtube.com",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5cz6m4nmLE4Tfh-vOuWQcDTZiPpNPeNb7buSmUpRNBHMCXPABTvFQxlK_fgF8AGom0fIhKq6DJ0ZwsJ2508ORvPVuZWajF-k0ZyFWUJVBsElpazvM7Jx2hw8JySpdAdyPJgEnOg=="
+    },
+    {
+      "title": "tradingkey.com",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfg6SLnDLftKSKyQzVALJXmnDVG2EsZF3ePzczea5Z63GsscGKS9VKwPr7rt19RsuRYm7Ay3cKHvO6K-BVRHdELx6jEJISJunBV-6jCHr4zVOVLVx8T2aTZr2hXPrG503wTomPcFd-V5qk84Z9y2pHy_gU_hf-9ZXyFfawZiLC-R8m5sfjkDZ8QyiuCooAmw=="
+    },
+    {
+      "title": "jabon.co.kr",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXvOtxsooeNxJNByfFNQhS6yH_HFUef8ytWQopZk_JJ5qgA8euXGxLNxP51GZGK7Rj-y4PcCz13MO4-eZ4wzsdNnra1UlHZIm4YsNuOLd3QhKTB4aZObhLxkDZmZSds8htCY6DhWYPV9RM4QAQuAo6a03N"
+    },
+    {
+      "title": "한국증시 전망, 삼성전자·SK하이닉스 반등 이어갈까…코스피 5000선 도전 | 김윤교 기자",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGULD3rujvouPhr3N_MErxfom7E2E1t6OT3lkJB9Bz9937SkbOCXCaIUav0xSrE-xuBSnJhDrBis98ZFuftWAdmDvm6Cc4mex1tp4L1qL38MDS0BzKM8baB_GKZoMC3RUk_u4PVQd9HTvdXz2GmS5euqgS4vHdf20pyOU="
+    },
+    {
+      "title": "‘증안펀드·젠슨 황 청문회’ 변수…코스피 5000선 탈환 갈림길 [주간 증시 전망]",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFashiBmgpPNX8DLAxBzi28rQr0YFm7JzVBPKj9mp2zcHPMwjJ-RfdAyzEXt6q4zA5uJUo4I20MoQknn-d0M7MI4I6QqCyyKYb1r3_Y1t3Ou2IqOqHpwSFPv08PAo86FYie"
+    },
+    {
+      "title": "젠슨 황 한마디에 또 출렁?…오천피 회복 여부 가를 변수",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_HbaQvFPfIsDC2NpA_ru8ATcb-fc9VG79TFVSeRBfVpu9zLLU6rYeN74VvxIPuavheC7Gj5tU-zFPQpbrjQ2ndGtPGp_ke3Xj5NxV_VFVxGPV_NYYZ-q8eQ9FgP1uLtvvHqrqWX9yT24="
+    },
+    {
+      "title": "■11월 11일 (수) 경제 캘린더",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFp8tVtO6xDJYEAmv_wG8P4jxHLcUnEFNE-P1mYyDW5cUwGXWWwbn5MtLrssEcSVu0sDQM7HpPewn1u3RGe6gdymwr64aEOwJJgLK3wtCIje_JvV2CBpsNQBB7v0u01RvHuS3DkvrVnUq5Nko0="
+    },
+    {
+      "title": "einfomax.co.kr",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLkVBI46MOzgONSG0GNPb4aNJkptcqtcieRR5VQn_-szMUuX54iqBwZv7yyrhNTF33i5Vm46n1qwGsI_arYzKSGVHOO6b0E1XkR1i9boYANAMxMqYkN6M_MZDoW-u8lGdHwXyxCRPW0J7Lsm8BhKf7xzJM0cRvMMJzvg=="
+    }
+  ],
+  "today": [
+    {
+      "theme_name": "AI/반도체",
+      "description": "전일 미국 증시에서 기술주 및 반도체 섹터가 크게 반등하며 시장을 주도했으며, 블랙프라이데이 기간 AI 기반 온라인 소비 급증에 따른 AI 수익화 기대감이 확산되고 있습니다. 엔비디아 CEO 젠슨 황의 의회 청문회는 AI 산업에 대한 시장의 관심을 더욱 증폭시킬 것으로 예상됩니다.",
+      "catalyst": "미국 기술주/반도체 강세 및 젠슨 황 엔비디아 CEO 의회 청문회 기대감",
+      "confidence": "높음",
+      "leader_stocks": [
+        {
+          "priority": 1,
+          "name": "엑스게이트",
+          "code": "356680",
+          "reason": "전일 코스닥 거래대금 상위권(999억원)에서 +24.67% 급등. 외국인 3일 연속 순매수 (+4.9만주) 및 기관 순매수 (+4.7만주) 동반. 네트워크 보안 솔루션 기업으로 AI 시대의 보안 중요성 부각에 따른 수혜 기대. 장중 실시간 수급에서도 강세 지속.",
+          "data_verified": true
+        },
+        {
+          "priority": 2,
+          "name": "지니언스",
+          "code": "263860",
+          "reason": "전일 코스피에서 +14.41% 상승, 거래대금 967억원. 외국인 2일 연속 순매수 (+1천주) 및 기관 4일 연속 순매수 (+3.5만주) 동반. 보안 소프트웨어 기업으로 AI 관련 보안 솔루션 수요 증가 기대.",
+          "data_verified": true
+        },
+        {
+          "priority": 3,
+          "name": "SK하이닉스",
+          "code": "000660",
+          "reason": "전일 코스피 거래대금 1위(1조 5321억원)를 기록하며 +7.66% 급등. 외국인 3일 연속 순매수 (+25.3만주)로 강력한 수급 확인. 미국 반도체 지수 강세에 직접적인 수혜 기대.",
+          "data_verified": true
+        },
+        {
+          "priority": 4,
+          "name": "삼성전자",
+          "code": "005930",
+          "reason": "전일 코스피 거래대금 2위(9092억원)를 기록하며 +3.63% 상승. 외국인 2일 연속 순매수 (+75만주) 유입. 국내 반도체 산업을 대표하는 대형주로서 시장 전반의 AI/반도체 랠리에 동참할 가능성 높음.",
+          "data_verified": true
+        }
+      ]
+    },
+    {
+      "theme_name": "로봇",
+      "description": "CES 2027에서 삼성전자의 휴머노이드 로봇 공개 전망이 국내 로봇 관련주에 대한 기대감을 높이고 있으며, 이는 AI 기술 발전과 맞물려 로봇 산업의 성장 잠재력을 부각시키는 요인으로 작용하고 있습니다.",
+      "catalyst": "CES 2027 삼성전자 휴머노이드 로봇 공개 전망",
+      "confidence": "보통",
+      "leader_stocks": [
+        {
+          "priority": 1,
+          "name": "레인보우로보틱스",
+          "code": "277810",
+          "reason": "전일 코스피에서 +7.34% 상승, 거래대금 723억원. 기관이 11일 연속 순매수 (+3천주)를 기록하며 지속적인 관심과 수급이 확인됨. 국내 대표 로봇 기업으로서 시장의 로봇 테마를 주도할 가능성 높음.",
+          "data_verified": true
+        },
+        {
+          "priority": 2,
+          "name": "삼현",
+          "code": "437730",
+          "reason": "전일 코스닥에서 +20.33% 급등, 거래대금 790억원. 외국인 순매수 (+3.6만주) 유입. 로봇 부품 및 자동화 솔루션 관련 기업으로 로봇 산업 성장에 따른 수혜 기대. 장중 실시간 수급에서도 강세 지속.",
+          "data_verified": true
+        },
+        {
+          "priority": 3,
+          "name": "코스모로보틱스",
+          "code": "439960",
+          "reason": "전일 코스닥에서 +4.37% 상승, 거래대금 257억원. 외국인 2일 연속 순매수 (+16.9만주) 유입. 로봇 관련 사업을 영위하며 테마 내에서 주목받을 수 있는 종목.",
+          "data_verified": true
+        }
+      ]
+    }
+  ],
+  "short_term": [
+    {
+      "theme_name": "2차전지/전력설비",
+      "description": "글로벌 전기차 시장 성장 및 LFP 양극재, 전력망 밸류체인 구축 기대감과 주요 종목의 기관 순매수가 단기 모멘텀을 제공할 수 있습니다. 다만, 과거 실패 테마 경고로 높은 변동성에 유의해야 합니다.",
+      "catalyst": "글로벌 전기차 시장 성장 및 LFP 양극재, 전력망 밸류체인 구축 기대감",
+      "confidence": "보통",
+      "target_period": "이번주",
+      "leader_stocks": [
+        {
+          "priority": 1,
+          "name": "삼성SDI",
+          "code": "006400",
+          "reason": "전일 +8.13% 상승, 기관 2일 연속 순매수",
+          "data_verified": true
+        },
+        {
+          "priority": 2,
+          "name": "LG에너지솔루션",
+          "code": "373220",
+          "reason": "전일 +4.30% 상승, 기관 5일 연속 순매수",
+          "data_verified": true
+        }
+      ]
+    },
+    {
+      "theme_name": "바이오/제약",
+      "description": "코로나19 재확산 우려 및 개별 기업 실적 개선, 신사업 기대감이 단기적인 이슈성 움직임을 만들 수 있습니다. 그러나 과거 실패 테마 경고로 인해 지속 가능성에 대한 신중한 접근이 필요합니다.",
+      "catalyst": "코로나19 재확산 우려 및 개별 기업 신사업 기대감",
+      "confidence": "낮음",
+      "target_period": "이번주",
+      "leader_stocks": [
+        {
+          "priority": 1,
+          "name": "디앤디파마텍",
+          "code": "347850",
+          "reason": "전일 +16.32% 급등, 기관 4일 연속 순매수",
+          "data_verified": true
+        },
+        {
+          "priority": 2,
+          "name": "SK바이오팜",
+          "code": "326030",
+          "reason": "전일 +7.85% 상승, 기관 11일 연속 순매수",
+          "data_verified": true
+        }
+      ]
+    },
+    {
+      "theme_name": "시장 안정화 관련주",
+      "description": "금융당국의 증시안정펀드(증안펀드) 규모 증액 논의로 시장 전반의 하방 경직성 확보 및 투자 심리 안정 기대감이 형성될 수 있습니다.",
+      "catalyst": "금융당국의 증시안정펀드 20조원 이상 증액 논의",
+      "confidence": "낮음",
+      "target_period": "이번주",
+      "leader_stocks": [
+        {
+          "priority": 1,
+          "name": "미래에셋증권",
+          "code": "006800",
+          "reason": "대표적인 대형 증권사로 시장 안정화 정책의 수혜 기대",
+          "data_verified": false
+        },
+        {
+          "priority": 2,
+          "name": "한국투자증권",
+          "code": "005940",
+          "reason": "대형 증권사로서 시장 안정화 정책의 수혜 기대",
+          "data_verified": false
+        }
+      ]
+    },
+    {
+      "theme_name": "건설/부동산",
+      "description": "국토부 장관의 도심복합사업 현장 방문 일정과 정부의 부동산 시장 안정화 및 공급 확대 정책 기대감으로 단기적인 관심이 예상됩니다.",
+      "catalyst": "국토부 장관의 도심복합사업 현장 방문 및 정부 부동산 정책 기대감",
+      "confidence": "낮음",
+      "target_period": "2~3일",
+      "leader_stocks": [
+        {
+          "priority": 1,
+          "name": "현대건설",
+          "code": "000720",
+          "reason": "대형 건설사로 정부 정책 수혜 기대",
+          "data_verified": false
+        },
+        {
+          "priority": 2,
+          "name": "GS건설",
+          "code": "006360",
+          "reason": "대형 건설사로서 테마 대표성 보유",
+          "data_verified": false
+        }
+      ]
+    }
+  ],
+  "long_term": [
+    {
+      "theme_name": "반도체",
+      "description": "AI, 5G, 자율주행 등 미래 산업의 핵심 동력으로서 반도체 수요의 구조적 성장이 지속될 것이며, 메모리 반도체 업황 회복 및 비메모리 반도체 경쟁력 강화 노력이 장기적인 성장 동력이 될 것입니다.",
+      "catalyst": "AI, 5G, 자율주행 등 미래 산업의 핵심 동력으로서 반도체 수요의 구조적 성장",
+      "confidence": "높음",
+      "target_period": "1개월 이내",
+      "leader_stocks": [
+        {
+          "priority": 1,
+          "name": "삼성전자",
+          "code": "005930",
+          "reason": "글로벌 메모리 및 파운드리 선두 주자로서 장기 성장 기대",
+          "data_verified": false
+        },
+        {
+          "priority": 2,
+          "name": "한미반도체",
+          "code": "042700",
+          "reason": "HBM 제조 필수 장비 공급 기업으로 반도체 산업 성장의 핵심 수혜주",
+          "data_verified": false
+        },
+        {
+          "priority": 3,
+          "name": "SK하이닉스",
+          "code": "000660",
+          "reason": "고대역폭 메모리(HBM) 등 차세대 메모리 기술 선도로 장기 성장 기대",
+          "data_verified": false
+        }
+      ]
+    },
+    {
+      "theme_name": "AI/소프트웨어 (로봇 포함)",
+      "description": "인공지능 기술의 급속한 발전과 다양한 산업 분야로의 확산, AI 기반 솔루션 및 서비스 시장의 폭발적인 성장, 정부의 AI 산업 육성 정책 지속으로 장기적인 성장 잠재력이 매우 높습니다.",
+      "catalyst": "인공지능 기술의 급속한 발전과 다양한 산업 분야로의 확산 및 정부 정책 지원",
+      "confidence": "높음",
+      "target_period": "1개월 이내",
+      "leader_stocks": [
+        {
+          "priority": 1,
+          "name": "두산로보틱스",
+          "code": "454910",
+          "reason": "협동 로봇 시장의 선두 주자로서 로봇 산업 성장의 핵심 수혜주",
+          "data_verified": false
+        },
+        {
+          "priority": 2,
+          "name": "네이버",
+          "code": "035420",
+          "reason": "국내 대표 AI 기술 기업 및 플랫폼으로서 AI 기반 서비스 확장 기대",
+          "data_verified": false
+        },
+        {
+          "priority": 3,
+          "name": "카카오",
+          "code": "035720",
+          "reason": "AI 기반 서비스 확장 및 플랫폼 경쟁력 강화를 통한 장기 성장 기대",
+          "data_verified": false
+        }
+      ]
+    }
+  ]
+}
