@@ -1,0 +1,236 @@
+{
+  "forecast_date": "2026년 12월 01일",
+  "generated_at": "2026-12-01T10:06:44.392301+09:00",
+  "market_context": "2026년 12월 01일 장 개장 전 기준, 전일 미국 증시는 성장주 중심의 강세를 보였으며, 이는 한국 증시의 기술주 및 성장 테마에 긍정적인 영향을 미칠 것으로 예상됩니다. 특히 블랙프라이데이 판매 호조 소식은 소비 심리 회복에 대한 기대감을 높였습니다.",
+  "us_market_summary": "S&P500은 0.65%, NASDAQ은 1.45% 상승하며 기술주 및 반도체 섹터가 강세를 보였고, 사이버보안 관련주와 블랙프라이데이 판매 호조에 힘입어 소매 및 소비재 섹터도 긍정적인 흐름을 나타냈습니다.",
+  "news_sources": [
+    {
+      "title": "Vercel Security Checkpoint",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHTXq8ZR7a8YRgUwXp80H4FgZzO__-vgP_KHP4GY1RqACCPv-rnyo0P5bAfngGo9fWLcgkHVjm2vrMjW_eA3cnLYI3C61njro3jvdBF-ih8c4fF0FVK2crysihJlOQKC3ZPeT1M4twXzkcVPaRB8vyjbBNhspQfllzIhCa7cc2uO-8qqxI8BQ="
+    },
+    {
+      "title": "증시 일제히 상승 기술주 반등에 나스닥 145글로벌 마감 시황",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEFnzCD7iCAUG3vbPD4REAEyHt4OJgFPSOMUU1AeKaGsz5oH8wnqwCaEihmUy47a_7MYpE2_0nGuutbrVuv1mdQGRv60AUfssyYEAkWGQrH1CO11UBbb84ykfgT9u24qNZSfkcIriQ6mqHBlkvyt1iKYCFgZVIbOv_3Yq3nQ=="
+    },
+    {
+      "title": "뉴욕증시 일제히 상승.. AI주 기대에 SK하이닉스 ADR도 급등 > 뉴스",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHH4JcX0-o-uvDlyu9shWJKr8qXFzB2rI8N-vMekFqBLifZphMROtCc7V4pao75bRGN4e5GHf1FH0Y_mA_q5vpBYCmeaMwoV76hgMSWmRUAEVaLgn5E-phfuZb62QJendRv-qdLVm_WETpWr4AhsN16q_JYojickg=="
+    },
+    {
+      "title": "[뉴욕증시] 고개 드는 바닥론…반도체 &#39;사자&#39;에 3대 지수 강세 마감",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBP-HP8Z9R9t-npd5DWVS8_h1qXuIsje3Ami3ALcG5KOZyy7I3A_m_1YSgZpFNJj_62AvExqWL05kWpxigNqZWWdTcmMT_MIoKYT1EaaX24q-KTv-6IP0tvP4OpLUqgQDfaVdIDrq_lGkoBQpMBikx3qk4In_UPKeAlpw="
+    },
+    {
+      "title": "einfomax.co.kr",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEYa46024o75qoQCmE4yR1v-fQn8ZOrzezcMtF0qnr37cfl0D5APHdRzEW7YcQehhTZrPG7N9ZIg1wbO8S0JfJ0jxCG5zHaU6p_6ENdUg9R6iyDbL_OwZIzJGs0L64otCQcT4UiUp0px7DjTtzyygkk7UjOSnCQfzErA=="
+    },
+    {
+      "title": "美증시, AI주 반등 이어가며 상승 마감…나스닥 1.5%↑",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXcqaDjj9JxuW_phZBiYHb9DZgKyuTdXtFy6NAT9mHOh7VWFb-PsV-Pe-5uENNobbzKQpCr4PwtUrb0uhcaBGVZ0jWReOSxDgssCgpEYU6KoHzHyoqMoVcViXcdcabm9844FUzyJDiqGPC1te5J1iIySvXe1RgqISE5Lot"
+    },
+    {
+      "title": "뉴욕증시, AI 반등 지속하며 일제히 상승 마감…나스닥 1.45%↑",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsoUgOV6Hrd1Bxx4Vy_h7Lfo1Y1v8C81MpS73GxwaJMPd7ggDQm7GUE5gXy38JlnHYqm9Dzgc88nW7Y-5uKe__MMDXKRSaNCO2dCUt3LigrdyaBYTQFmmf4aWj1no_kr1DlhQQeWDzXeoDRA=="
+    },
+    {
+      "title": "11월 30일 미국증시 마감 정리, 필라델피아 반도체 지수 급등 이유와 월요일 국장 영향 (블랙프라이데이&middot;증안펀드)",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXYZecGpyuKrVWFDCoQmH3NesEtGUDGiwnaA98TFPIIt5oo9irxb7r9EvDnnZZUqi38inRD4LvxbhEPq35PNqSLX_Ntr-JgqbosqwOg1viEa8DKrQnRRtmP2seZzwU_HzdbqzBeIQbKqr43fyaOBTyKtuy4_viDks_3AM0eN7KwuMm0BARe43PsqdP6-Y00P7Av1PUQ-ueTrCZ04L7wfzArZL7a4E8cu0RXOlPAIoilUzSbraq_GRkGCDa8lvV5TDO3KyhW1JPmJlM573z4lLlFjfawM3mpWreHCGvZZX1mnO7lEsLPxtlv2S4GEMDNUHmFMpjK9S1YNJnWIKfguuzAZZwz3xCgjoWG9NVeP6TbZF2P2e-kON5miaVlllVtnZb8gDYynR5En5Q0FIaJ-GyRdlRxhi_KxfYTr2yvDVke27U9NlzblVa69C7setKVlE1GNM6jPsjLeyAgTC1opREc7Q3j3PxoC5AVA-tSgcLKkw5QfmIlQROcw_FZV9rqp_w06es5Yyxh8dGMugUmFXizvxXTmJvnrX3hD3QWLBXZwnM_gQZpf75laYi5lsDiZ8fMAxbywjykpuLTmIcNYfk9lVFfrikodXO3hBRcvVT1XW_Dlruf1ujG1aXyO78CTD72BW0SAGce7CETHale24zsktqBRsSrDc="
+    },
+    {
+      "title": "2026년 금융통화위원회 정기회의 개최 및 의사록 공개 예정일정 | 경제정책자료 |KDI 경제교육·정보센터",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7HFWli8lndcbH7e19BNRp4IQ2hyTP29cifMbMi41tmlNUrGJXvbmYXjoYZmGE2em3tGlMmCKsvFURfemIbZRkQqSA955y1j2sZKC1q75YIhJuqjXqap3d-8f-vQo81w4eZAMm7FtvfEyyO4nfcLcRf_YlcHiROkMn7sqZx-f3TDgGRg=="
+    },
+    {
+      "title": "[아침 경제 브리핑] 12월 1일…증시 급등·세수 증가·산업생산 감소 外 : 경제 : 재경일보",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkLnHLMKGSyB12hARMmVZfVDx9S3OE8qxFqs57-BEH0IzIphRKM7JPlC6OqRxxOGaHR7Kde1BlLi6Vsk0id3cwg6o0mvW2s-T82Yh9byn6fmcGDbk2b28dPCZL9N-w"
+    },
+    {
+      "title": "금리 인상 뒤 첫 물가 성적표…가계 자산·부채 통계도 나온다",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNHbCl0XbT2gXd7G2Z4Pkuk0UfvNbH2P5zqTwwNgTBjPxYKcJ6OqQNP-fkqchGelHFQRQE1rDUMO8_r3TFsa6I4MQXWqDCGhTi3NSvUXqtv_WX-BhRB0wEYHkTBDg_n9uWEQ24NFE4vcp3QB-HxmHtXlhn7UGQNIUleVaq"
+    },
+    {
+      "title": "moneytoring.ai",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4vDbEgWg3PjFE1CXBbEvQfdVVITf5bBMhofJMGp_vhx-1zhhbQyHPT1HfaMBadeRJ-530TTznSFwTU_XJau479DOHjQlcgtQk1oD57A84eYw8TmKpwvnF3EF7Ih2iPjc="
+    },
+    {
+      "title": "대한민국",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzEakbuJyvDUSJ2N24IJG0aCCSnc1-iSI1P2WLOyi-rw_Nz8BBOqwcXY_U_O2_UqbWzqzVe33GhkA9IMPIVKjZQ3n59IDl4vuP7yqj5rkLOpcNwnY0xUWvOZw23kIfRj0cRClA_KwZyDPv28wtfTM="
+    },
+    {
+      "title": "12월 경제지표 발표 잇따라…2일 물가·9일 국민소득",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHct5ler4Xi-rqNtSC4H4idAVRjKqm6tbHdvqsIvbDXt61npsnkmRLoCvv9rm8NoiaX7j1hkgnQ2TGpN-Tuk7oZ1k71qORGJ3w02N2K19gQ3wbp_xEoIrZ9eD4qQfhgZ58DAJDXAtYuJkpKbb26ng_kpPY="
+    },
+    {
+      "title": "[KFT 모닝 브리프] 2026.12.01 — 오늘 꼭 알아야 할 국내외 경제뉴스",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5Y17HKw29hT680bmUbgVjYDvXvrDJerFlpndpK8CkK7-o9d0qBibLWaBAVkfbp7e-ldxkfcUkChmzFL5_szHDLfAvaXFsX0zoM3Oy6kPnXhLofiovTP1bDki96h9AUn7G7e8whXC4dKKiirUcpmXw3W8JHd2_QR9Mx73bMrM4AXKhKQ=="
+    },
+    {
+      "title": "경제 캘린더 | 오늘의 경제 지표 발표 일정 (한국 시간) / Axi KR",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-iSL4JtcEB100QIIhB-YvKWVvaVatzZ4Ylrb2SesfV0GcQsa7TeTLHYUImpNmGoKQKwc7DmQRfd56nYHy74Xszb4hBOMAsMQmM6RzzHCAH6yax_9E4m6sd0KDUgBOMuMj9S90hKeSNz2NBn7PKIVdhw=="
+    }
+  ],
+  "today": [
+    {
+      "theme_name": "AI/소프트웨어 (AI/반도체 포함)",
+      "description": "전일 미국 증시에서 NASDAQ 지수가 1.45% 상승하며 기술주 강세를 이끌었고, 엔비디아가 AI 칩 수출 통제 강화에도 불구하고 강세를 보인 점이 국내 AI 및 반도체 관련주에 긍정적인 투자 심리를 형성할 것으로 예상됩니다. AI 기술 발전과 반도체 수요는 지속적인 메가 트렌드를 형성하고 있습니다.",
+      "catalyst": "미국 기술주 강세 및 엔비디아 AI 칩 관련 뉴스",
+      "confidence": "높음",
+      "leader_stocks": [
+        {
+          "priority": 1,
+          "name": "에스피소프트",
+          "code": "443670",
+          "reason": "전일 AI/소프트웨어 테마의 대장주로 외국인 순매수와 함께 9.28% 상승했으며, 장중 실시간 수급에서도 외국인 순매수와 함께 9.66%의 강세를 보였습니다. 최근 대장주 실적 피드백에서도 종가 평균 +7.8%, 최고가 평균 +11.4%로 '안정'적인 성과를 기록하여 테마 내 가장 강력한 모멘텀을 보유하고 있습니다.",
+          "data_verified": true
+        },
+        {
+          "priority": 2,
+          "name": "원익홀딩스",
+          "code": "030530",
+          "reason": "전일 2.27% 상승하며 622억원의 거래대금을 기록했고, 외국인이 2일 연속 순매수했습니다. 반도체 장비 관련주로서 AI/반도체 테마의 수혜를 받을 수 있습니다.",
+          "data_verified": true
+        },
+        {
+          "priority": 3,
+          "name": "SK하이닉스",
+          "code": "000660",
+          "reason": "전일 코스피 시장에서 11,233억원의 압도적인 거래대금을 기록하며 0.89% 상승했습니다. 외국인 순매도는 있었으나, 미국 반도체 섹터 강세의 직접적인 수혜주로 볼 수 있습니다.",
+          "data_verified": true
+        }
+      ]
+    },
+    {
+      "theme_name": "사이버보안",
+      "description": "전일 미국 증시에서 사이버보안 관련주들이 급등했다는 소식이 전해지며 글로벌 사이버 보안 시장의 성장 기대감이 높아졌습니다. 이는 국내 사이버 보안 솔루션 기업들의 투자 심리 개선으로 이어질 것입니다.",
+      "catalyst": "미국 사이버보안 관련주 급등",
+      "confidence": "높음",
+      "leader_stocks": [
+        {
+          "priority": 1,
+          "name": "아이씨티케이",
+          "code": "456010",
+          "reason": "전일 코스닥 시장에서 16.59% 급등하며 697억원의 높은 거래대금을 기록했고, 외국인이 4일 연속 순매수했습니다. 장중 실시간 수급에서도 외국인 순매수와 함께 17.03%의 강세를 보여 테마 내 핵심 대장주로 판단됩니다.",
+          "data_verified": true
+        },
+        {
+          "priority": 2,
+          "name": "엑스게이트",
+          "code": "356680",
+          "reason": "전일 코스닥 시장에서 5.07% 상승하며 1,412억원의 높은 거래대금을 기록했고, 외국인이 20만주 순매수했습니다. 장중 실시간 수급에서도 외국인 순매수와 함께 5.12% 상승하며 강한 수급을 보여줍니다.",
+          "data_verified": true
+        },
+        {
+          "priority": 3,
+          "name": "지니언스",
+          "code": "263860",
+          "reason": "전일 코스피 시장에서 514억원의 높은 거래대금을 기록했습니다. 비록 외국인 순매도가 있었으나, 사이버보안 분야에서 대표성을 가지는 종목으로 테마의 흐름에 따라 주목받을 수 있습니다.",
+          "data_verified": true
+        }
+      ]
+    },
+    {
+      "theme_name": "방산/우주항공",
+      "description": "러시아와 에스토니아 간 국경 폐쇄 소식 및 러시아의 미얀마 T-90 탱크 인도 등 글로벌 지정학적 긴장이 지속되는 상황은 각국의 국방력 강화 및 우주 안보에 대한 관심으로 이어져 국내 방산 및 우주항공 기업들에 긍정적인 영향을 미칠 것으로 예상됩니다.",
+      "catalyst": "글로벌 지정학적 긴장 지속",
+      "confidence": "보통",
+      "leader_stocks": [
+        {
+          "priority": 1,
+          "name": "하나에어로",
+          "code": "271160",
+          "reason": "장중 실시간 수급에서 외국인 17만주 순매수와 함께 29.96% 급등하며 상한가에 근접한 강세를 보였습니다. 이는 지정학적 리스크 고조에 따른 방산/우주항공 테마의 강력한 촉매를 반영하는 것으로 판단됩니다.",
+          "data_verified": true
+        },
+        {
+          "priority": 2,
+          "name": "이노스페이스",
+          "code": "462350",
+          "reason": "장중 실시간 수급에서 외국인 1.8만주 순매수와 함께 21.79% 상승하며 우주항공 분야의 강세를 보여주었습니다. 우주 발사체 관련 기술력을 보유하고 있어 테마의 수혜를 받을 수 있습니다.",
+          "data_verified": true
+        },
+        {
+          "priority": 3,
+          "name": "두산에너빌리티",
+          "code": "034020",
+          "reason": "전일 3.21% 상승하며 421억원의 거래대금을 기록했습니다. 원전 관련 사업을 영위하고 있어 방산 테마와 직접적인 연관성은 낮지만, 국가 안보 및 에너지 안보 측면에서 간접적인 수혜를 기대할 수 있습니다. 다만, 외국인 순매도가 있었으므로 주의가 필요합니다.",
+          "data_verified": true
+        }
+      ]
+    }
+  ],
+  "short_term": [
+    {
+      "theme_name": "금융 (증권시장안정펀드 관련)",
+      "description": "전일 코스피 급등의 주요 원인 중 하나로 증권시장안정펀드(증안펀드) 가동 및 증액 기대감이 꼽혔습니다. 금융당국이 증안펀드 규모를 추가로 늘리기로 뜻을 모으면서 시장의 유동성 공급과 심리 안정에 기여할 것으로 예상됩니다.",
+      "catalyst": "증권시장안정펀드 가동 및 증액 기대감",
+      "confidence": "보통",
+      "target_period": "이번주",
+      "leader_stocks": [
+        {
+          "priority": 1,
+          "name": "카카오뱅크",
+          "code": "323410",
+          "reason": "전일 코스닥 등락률 +0.67%, 거래대금 496억원. 외국인 2일 연속 순매수 및 기관 11일 연속 순매수로 매우 강력한 양매수 수급. 시장 안정화에 따른 성장주 심리 개선 및 자체적인 실적 기대감 반영.",
+          "data_verified": true
+        },
+        {
+          "priority": 2,
+          "name": "KB금융",
+          "code": "105560",
+          "reason": "전일 코스피 등락률 +0.34%, 거래대금 3,024억원. 외국인 2일 연속 순매수 유입. 증안펀드 참여 금융사로서 시장 안정화 기대감 반영.",
+          "data_verified": true
+        }
+      ]
+    },
+    {
+      "theme_name": "제약/바이오",
+      "description": "증권사 리포트에서 내년 실적 개선이 기대되는 업종으로 언급되었으며, 장기 금리 하락에 따른 수혜가 기대됩니다. 코로나19 재확산 우려 등 개별 기업의 모멘텀이 작용할 수 있습니다.",
+      "catalyst": "내년 실적 개선 기대감 및 장기 금리 하락 수혜",
+      "confidence": "보통",
+      "target_period": "7일 이내",
+      "leader_stocks": [
+        {
+          "priority": 1,
+          "name": "JW신약",
+          "code": "067290",
+          "reason": "에이전트 2에서 대장주로 언급되었으며, 외국인 및 기관의 양매수 수급이 확인되었습니다.",
+          "data_verified": true
+        }
+      ]
+    }
+  ],
+  "long_term": [
+    {
+      "theme_name": "로봇",
+      "description": "증권사 리포트에서 내년 주도주로 부상할 업종으로 제안되었습니다. 산업 자동화 및 AI 기술 발전과의 시너지 효과가 기대됩니다.",
+      "catalyst": "산업 자동화 및 AI 기술 발전 시너지",
+      "confidence": "낮음",
+      "target_period": "1개월 이내",
+      "leader_stocks": [
+        {
+          "priority": 1,
+          "name": "레인보우로보틱스",
+          "code": "277810",
+          "reason": "로봇 산업의 대표적인 성장주로, 장기적인 관점에서 AI 및 자동화 트렌드의 수혜가 예상됩니다.",
+          "data_verified": false
+        }
+      ]
+    },
+    {
+      "theme_name": "방산",
+      "description": "증권사 리포트에서 내년 주도주로 부상할 업종으로 제안되었습니다. 글로벌 지정학적 리스크 지속 및 K-방산 수출 확대 기대감이 유효합니다.",
+      "catalyst": "글로벌 지정학적 리스크 및 K-방산 수출 확대",
+      "confidence": "낮음",
+      "target_period": "1개월 이내",
+      "leader_stocks": [
+        {
+          "priority": 1,
+          "name": "한화에어로스페이스",
+          "code": "012450",
+          "reason": "K-방산의 대표 기업으로, 해외 수출 확대 및 기술력 강화에 따른 장기적인 성장 잠재력이 높습니다.",
+          "data_verified": false
+        }
+      ]
+    }
+  ]
+}
