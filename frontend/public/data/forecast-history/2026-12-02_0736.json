@@ -1,0 +1,269 @@
+{
+  "forecast_date": "2026년 12월 02일",
+  "generated_at": "2026-12-02T07:36:03.886859+09:00",
+  "market_context": "전일 미국 증시의 AI 기술주 및 반도체 섹터 랠리에 힘입어 국내 증시 또한 외국인 순매수로 코스피가 4거래일 연속 상승했습니다. 다만, 코스닥은 하락 마감하며 특정 테마로의 수급 쏠림 현상이 나타났고, 국제유가 급등과 미국 국채금리 상승은 인플레이션 및 금리 인상 경계감을 높이고 있습니다.",
+  "us_market_summary": "전일 미국 증시는 AI 기술주와 반도체 섹터의 강력한 랠리에 힘입어 상승 마감했습니다. 필라델피아 반도체 지수가 4.71% 급등하며 기술주 전반의 강세를 이끌었습니다.",
+  "news_sources": [
+    {
+      "title": "뉴욕증시, AI 기술주 강세에 3일째 상승…나스닥 1.3%↑(종합)",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHN-4j1-ZG7OI61u-4gzbjN-WylzjRVN2NrFiSdZTFX89TXQ5waJk-M20Yovu__140KFIKdI62YPk741pdySIcfLeRgC7w8WV6VUl7MYmKA_7WRsnXdpRxHpGDv9jf4XNLckkFnG6kKn2YW"
+    },
+    {
+      "title": "AI 투자심리 회복…나스닥 1.3% 상승[뉴욕마감]",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkMtKn7t_Z2_qZHxV1Woi-SBljE_w8RqQYlzKPwMd9817rj48O7fsvpkQFb6OfP1OUUI5_hLANtF56_FYwoecV64nvHqMi_m_o7OAxxofkOL_srZN-lIPrQAbganvDFhMfeSs4CxiDRZy2o8VLmdH1MFntWg=="
+    },
+    {
+      "title": "뉴욕증시, 기술주 랠리에 3거래일째 상승…반도체지수 4.71% 급등",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDMMbHBdvcfY8yQa2LuuvuxfXqd7431nUBXTiGSBF0TzLHy6Rk3R7PqvNmMMRWnGs5y5cFL0joLRb3nigshXEILikJIf2n4iFEGeTsz-qoTm_207X8dT2ooeeFsNuMsNBp9s8WatYZu_oLAA=="
+    },
+    {
+      "title": "[뉴욕 마켓 브리핑](2일)",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-uXkcxkcSEcw9C5zyiKFKi0rzj0mUuULFEwC8FjWv7tUVBAvCq5SYlduxH1Q4Gm8Gs0i4zYSAOjY4WuG4XjMByPd683q3tnm1qYutxSxrErDqaRSo7rWgRUtagav8--Ew1zVW7yMCVRd88TxyyuLHwNHG4HmEvmv-qy0="
+    },
+    {
+      "title": "뉴욕증시, AI주 랠리에 상승 마감…나스닥 1.31%↑",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfmRv9CgimCRqwYk5kCv6n2h8JMgJYl5mZEVYBiuV3wkB8HmISAFWnn0QFyk0NJjIWvRS00E073byeT4VRA74paa9oWImTUmvFnt51Un9B4z2w5Mm1YLpXjTRTpBTh8nS3LxMiMwvxUfoS9VX7Xg=="
+    },
+    {
+      "title": "upkoreanews.kr",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXnYwK44fZvRqMENUgk43kAdjjrteTyYY1YoatPkqm5I_dUB7BZmzO6l7FQR-otit4Ro6pZ2p46RcKs6eKghTZSW3zB4V9LWdKZqOq--6oeXI9pvT2q51rYw80PF0VkNz_h2X74lPo61HZNZBXwN3_aAwM3hvm9W4="
+    },
+    {
+      "title": "이제 좀 오르나 했는데…삼전닉스 개미들 또 조마조마",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7DUZB0PzHB6T_yMefSg7aFMgHs69GxflECy6c_3JsZoxf6Ktxj0T7_GQOWB7M79WQvtNYFNcgnETCTJehmZWm1AptsRublpW7G1K4y87jj8QVbZvB2u2lmNmZ9yohCxLTGX4A3hkHq7U="
+    },
+    {
+      "title": "newsian.co.kr",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVv3YBep0LOKVtJbdPKH7_OxxbSpehBGxRpDEjFYBOptYOkMerhG0IQsikuwZKkBf5xMZvK8w4c1tIIddHthTeT90Y1h5p75wWUMCtO5jq0z-OiJllnjGizKzGq2hfVB33vEniPTufjC9cJFCVF9Xxeo6Ghvb71Q=="
+    },
+    {
+      "title": "403 Forbidden",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcjvvzflmMyqFu5GDHrFpSAP1oQqgGddpP5zXcYCbE2aDd9p01r-yN-Ywsy8QzNM2LX1PnaAKzdqTeszoZ3ahzIuW21qd5bGXBL7BtTP7OXoJTxHuX765vCA275zHBkYDjiKfgB9CHxzqVGJx_CZ73TA=="
+    },
+    {
+      "title": "einfomax.co.kr",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEn6Zbr_O5zi7TUKYe80oKEQCdfDmaBrdXIh06G_01L4Hq4FS9QocPBjo-Dz8lKoL2pf9f1-Fg8CnaDZ8faq7kQ_DrNyUcWUS_R5pmvyWWILDzhKA_NHKzGV03FqJdD2AV0u63IK_dzaRC6TFEXHZQEmHWMLIjdwhHfpg=="
+    },
+    {
+      "title": "investing.com",
+      "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHM0SPW1ckMSbttBFXAw6SKQe5iKQGDnu0n6VrtIybfL92FRus_3jlQD9CPEFgqpyNdEpLEsK-qcShY3mFj7J239jMYIINBostww2CRMnywYZ26E2HX9g1oBCAc9unDYIGyFhDqCI4="
+    }
+  ],
+  "today": [
+    {
+      "theme_name": "AI/반도체/로봇/IT하드웨어",
+      "description": "전일 미국 증시의 AI 기술주 및 반도체 섹터의 강력한 상승세와 국내 반도체 수출 역대 최대 실적 기록, 외국인 투자자의 반도체 대형주 집중 순매수 지속에 힘입어 오늘 장 개장과 동시에 즉각적인 시장 반응이 예상됩니다. 고대역폭메모리(HBM) 및 데이터센터용 eSSD 수요 증가 기대감, AI 기술 발전 및 로봇 시장 성장이 주요 배경입니다.",
+      "catalyst": "미국 AI/반도체 랠리, 국내 반도체 수출 최대 실적, 외국인 순매수",
+      "confidence": "높음",
+      "leader_stocks": [
+        {
+          "priority": 1,
+          "name": "엑스게이트",
+          "code": "356680",
+          "reason": "전일 코스닥 거래대금 상위(2위), 기관 2일 연속 순매수. (AI 기반 보안 솔루션/소프트웨어)",
+          "data_verified": true
+        },
+        {
+          "priority": 2,
+          "name": "SK하이닉스",
+          "code": "000660",
+          "reason": "전일 코스피 거래대금 1위, 외국인 4일 연속 순매수.",
+          "data_verified": true
+        },
+        {
+          "priority": 3,
+          "name": "삼성전자",
+          "code": "005930",
+          "reason": "전일 코스피 거래대금 2위, 외국인 3일 연속 순매수.",
+          "data_verified": true
+        }
+      ]
+    },
+    {
+      "theme_name": "소비재/유통",
+      "description": "오늘 오전 8시에 발표될 2026년 11월 소비자물가동향 결과에 따라 소비 심리 변화 및 금리 인상 우려 완화/강화 기대감이 형성될 것입니다. 물가 안정 시 소비 심리 회복에 긍정적인 영향을 미칠 것으로 예상됩니다.",
+      "catalyst": "국내 11월 소비자물가동향 발표",
+      "confidence": "보통",
+      "leader_stocks": [
+        {
+          "priority": 1,
+          "name": "에이피알",
+          "code": "278470",
+          "reason": "전일 코스피 거래대금 상위, 외국인/기관 2일 연속 순매수. (뷰티테크/소비재)",
+          "data_verified": true
+        }
+      ]
+    },
+    {
+      "theme_name": "에너지/정유",
+      "description": "전일 중동발 원유 공급 차질 우려로 국제유가(WTI)가 4.77% 급등했습니다. 이는 단기적으로 정유 및 화학 섹터의 수혜 기대감을 높일 수 있습니다.",
+      "catalyst": "국제유가(WTI) 4.77% 급등",
+      "confidence": "보통",
+      "leader_stocks": [
+        {
+          "priority": 1,
+          "name": "S-Oil",
+          "code": "010950",
+          "reason": "국내 대표 정유주로서 국제유가 상승 수혜 기대.",
+          "data_verified": false
+        },
+        {
+          "priority": 2,
+          "name": "SK이노베이션",
+          "code": "096770",
+          "reason": "국내 대표 정유/화학주로서 국제유가 상승 수혜 기대.",
+          "data_verified": false
+        }
+      ]
+    }
+  ],
+  "short_term": [
+    {
+      "theme_name": "AI/반도체/로봇/IT하드웨어",
+      "description": "글로벌 AI 산업의 구조적 성장과 고대역폭메모리(HBM) 등 고부가가치 반도체 수요 증가, 로봇 기술 발전 및 적용 확대가 지속될 것으로 예상됩니다. 엔비디아 관련 일정 및 마이크론 실적 발표 등 향후 글로벌 이벤트가 모멘텀을 이어갈 것입니다.",
+      "catalyst": "글로벌 AI 산업 성장, HBM 수요 증가, 로봇 기술 발전",
+      "confidence": "높음",
+      "target_period": "7일 이내",
+      "leader_stocks": [
+        {
+          "priority": 1,
+          "name": "SK하이닉스",
+          "code": "000660",
+          "reason": "글로벌 HBM 시장 선도 및 외국인 순매수 지속.",
+          "data_verified": true
+        },
+        {
+          "priority": 2,
+          "name": "삼성전자",
+          "code": "005930",
+          "reason": "글로벌 반도체 산업 리더 및 외국인 순매수 지속.",
+          "data_verified": true
+        },
+        {
+          "priority": 3,
+          "name": "레인보우로보틱스",
+          "code": "277810",
+          "reason": "전일 코스피 거래대금 상위, 외국인 3일 연속 순매수. (로봇)",
+          "data_verified": true
+        }
+      ]
+    },
+    {
+      "theme_name": "2차전지/전력설비",
+      "description": "글로벌 전기차 시장 성장 지속과 LFP 양극재 기술 발전 및 도입 확대가 기대됩니다. 또한 전력망 밸류체인 구축 및 에너지 인프라 투자 확대가 단기적인 관심을 받을 수 있습니다.",
+      "catalyst": "글로벌 전기차 시장 성장, LFP 기술 발전, 전력 인프라 투자",
+      "confidence": "보통",
+      "target_period": "이번주",
+      "leader_stocks": [
+        {
+          "priority": 1,
+          "name": "삼성SDI",
+          "code": "006400",
+          "reason": "전일 코스피 거래대금 상위, 기관 4일 연속 순매수. (2차전지 대형주)",
+          "data_verified": true
+        }
+      ]
+    },
+    {
+      "theme_name": "증권/금융투자",
+      "description": "10조 7600억원 규모의 증권시장안정펀드(증안펀드) 출자금 납입 시작 및 추가 증액 검토 소식과 외국환거래법 일부개정법률안 시행이 시장의 하방 경직성을 확보하고 투자 심리 안정화에 기여할 것으로 예상됩니다.",
+      "catalyst": "증권시장안정펀드 출자금 납입 시작",
+      "confidence": "낮음",
+      "target_period": "2~3일",
+      "leader_stocks": [
+        {
+          "priority": 1,
+          "name": "미래에셋증권",
+          "code": "006800",
+          "reason": "국내 대표 증권사로서 시장 안정화 정책의 간접적 수혜 기대.",
+          "data_verified": false
+        },
+        {
+          "priority": 2,
+          "name": "한국금융지주",
+          "code": "071050",
+          "reason": "국내 대표 금융지주사(증권업 포함)로서 시장 안정화 정책의 간접적 수혜 기대.",
+          "data_verified": false
+        }
+      ]
+    },
+    {
+      "theme_name": "가상자산 및 AI 투자",
+      "description": "미국 시장 내 비트코인 및 가상자산 관련주 동반 강세와 AI 기술 발전에 따른 관련 투자 확대 심리가 단기적으로 영향을 미칠 수 있습니다.",
+      "catalyst": "미국 가상자산 관련주 강세, AI 투자 심리 확대",
+      "confidence": "낮음",
+      "target_period": "2~3일",
+      "leader_stocks": [
+        {
+          "priority": 1,
+          "name": "SK스퀘어",
+          "code": "402340",
+          "reason": "전일 코스닥 거래대금 1위, 기관 2일 연속 순매수. (투자회사로서 AI 및 가상자산 관련 포트폴리오 보유 가능성)",
+          "data_verified": true
+        }
+      ]
+    }
+  ],
+  "long_term": [
+    {
+      "theme_name": "AI/반도체/로봇",
+      "description": "4차 산업혁명의 핵심 기술로서 AI, 반도체, 로봇 산업의 지속적인 발전과 모든 산업 분야로의 확산이 장기적인 성장을 이끌 것입니다. 데이터 폭증에 따른 고성능 반도체 수요 증가와 인구 고령화 및 생산성 향상을 위한 로봇 도입 가속화가 핵심 동력입니다.",
+      "catalyst": "4차 산업혁명 핵심 기술 발전 및 확산",
+      "confidence": "높음",
+      "target_period": "1개월 이내",
+      "leader_stocks": [
+        {
+          "priority": 1,
+          "name": "두산로보틱스",
+          "code": "454910",
+          "reason": "전일 코스닥 거래대금 상위, 기관 2일 연속 순매수. (협동로봇 시장 선도)",
+          "data_verified": true
+        },
+        {
+          "priority": 2,
+          "name": "삼성전자",
+          "code": "005930",
+          "reason": "글로벌 반도체 및 IT 산업 리더로서 AI 시대 핵심 수혜주.",
+          "data_verified": true
+        },
+        {
+          "priority": 3,
+          "name": "SK하이닉스",
+          "code": "000660",
+          "reason": "고대역폭메모리(HBM) 등 첨단 메모리 시장 선도로 AI 시대 필수 기업.",
+          "data_verified": true
+        }
+      ]
+    },
+    {
+      "theme_name": "2차전지/전력설비",
+      "description": "전 세계적인 탄소 중립 정책 강화 및 에너지 전환 가속화, 전기차 시장의 장기적인 성장, 신재생에너지 발전 확대에 따른 전력 인프라 구축 및 스마트 그리드 수요 증가가 장기적인 성장 동력으로 작용할 것입니다.",
+      "catalyst": "탄소 중립 정책, 전기차 시장 성장, 신재생에너지 확대",
+      "confidence": "높음",
+      "target_period": "1개월 이내",
+      "leader_stocks": [
+        {
+          "priority": 1,
+          "name": "HD현대일렉트릭",
+          "code": "267260",
+          "reason": "전력기기 및 전력 솔루션 전문 기업으로서 전력 인프라 투자 확대 수혜.",
+          "data_verified": false
+        },
+        {
+          "priority": 2,
+          "name": "삼성SDI",
+          "code": "006400",
+          "reason": "2차전지 및 에너지 솔루션 기업으로서 전기차 및 ESS 시장 성장 수혜.",
+          "data_verified": true
+        },
+        {
+          "priority": 3,
+          "name": "LG에너지솔루션",
+          "code": "373220",
+          "reason": "글로벌 2차전지 선도 기업으로서 전기차 시장 성장의 핵심 수혜주.",
+          "data_verified": false
+        }
+      ]
+    }
+  ]
+}
