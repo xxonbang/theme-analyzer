@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-04 15:44:38",
+  "generated_at": "2026-12-07 15:44:38",
   "period": {
-    "start": "2026-11-04",
-    "end": "2026-12-04",
-    "trading_days": 23
+    "start": "2026-11-09",
+    "end": "2026-12-07",
+    "trading_days": 21
   },
   "overall": {
-    "cumulative_return": 295.02,
-    "cumulative_high_return": 727.2,
-    "avg_daily_return": 6.29,
-    "volatility": 5.54,
-    "sharpe_ratio": 1.13,
+    "cumulative_return": 312.32,
+    "cumulative_high_return": 692.45,
+    "avg_daily_return": 7.13,
+    "volatility": 5.91,
+    "sharpe_ratio": 1.2,
     "max_drawdown": 2.28,
-    "win_rate": 82.6,
-    "win_days": 19,
-    "loss_days": 4,
+    "win_rate": 85.7,
+    "win_days": 18,
+    "loss_days": 3,
     "flat_days": 0,
-    "avg_win": 7.83,
-    "avg_loss": -1.01,
-    "profit_loss_ratio": 7.75,
+    "avg_win": 8.46,
+    "avg_loss": -0.82,
+    "profit_loss_ratio": 10.32,
     "max_win_streak": 9,
     "max_loss_streak": 2,
     "best_day": {
@@ -31,138 +31,130 @@
     }
   },
   "recent_5d": {
-    "avg_return": 8.18,
+    "avg_return": 10.55,
     "win_rate": 100.0
   },
   "theme_performance": [
     {
       "theme": "AI/소프트웨어",
-      "count": 23,
-      "win_rate": 91.3,
-      "avg_return": 26.77,
-      "total_return": 615.62
+      "count": 21,
+      "win_rate": 90.5,
+      "avg_return": 28.83,
+      "total_return": 605.48
     },
     {
       "theme": "2차전지/전력설비",
-      "count": 26,
-      "win_rate": 57.7,
-      "avg_return": 5.24,
-      "total_return": 136.31
+      "count": 23,
+      "win_rate": 60.9,
+      "avg_return": 6.03,
+      "total_return": 138.74
     },
     {
       "theme": "바이오/제약",
-      "count": 46,
-      "win_rate": 47.8,
-      "avg_return": 0.69,
-      "total_return": 31.74
+      "count": 42,
+      "win_rate": 50.0,
+      "avg_return": 0.89,
+      "total_return": 37.39
     }
   ],
   "market_performance": [
     {
       "market": "KOSDAQ",
-      "count": 23,
-      "win_rate": 91.3,
-      "avg_return": 26.77
+      "count": 21,
+      "win_rate": 90.5,
+      "avg_return": 28.83
     },
     {
       "market": "KOSPI",
-      "count": 72,
-      "win_rate": 51.4,
-      "avg_return": 2.33
+      "count": 65,
+      "win_rate": 53.8,
+      "avg_return": 2.71
     }
   ],
   "cumulative_series": [
     {
-      "date": "2026-11-04",
-      "cumulative_return": 8.65
-    },
-    {
-      "date": "2026-11-05",
-      "cumulative_return": 13.67
-    },
-    {
-      "date": "2026-11-06",
-      "cumulative_return": 11.86
-    },
-    {
       "date": "2026-11-09",
-      "cumulative_return": 11.66
+      "cumulative_return": -0.18
     },
     {
       "date": "2026-11-10",
-      "cumulative_return": 27.48
+      "cumulative_return": 13.96
     },
     {
       "date": "2026-11-11",
-      "cumulative_return": 45.66
+      "cumulative_return": 30.22
     },
     {
       "date": "2026-11-12",
-      "cumulative_return": 62.43
+      "cumulative_return": 45.2
     },
     {
       "date": "2026-11-13",
-      "cumulative_return": 81.76
+      "cumulative_return": 62.48
     },
     {
       "date": "2026-11-16",
-      "cumulative_return": 97.32
+      "cumulative_return": 76.39
     },
     {
       "date": "2026-11-17",
-      "cumulative_return": 111.09
+      "cumulative_return": 88.7
     },
     {
       "date": "2026-11-18",
-      "cumulative_return": 124.85
+      "cumulative_return": 101.01
     },
     {
       "date": "2026-11-19",
-      "cumulative_return": 144.26
+      "cumulative_return": 118.35
     },
     {
       "date": "2026-11-20",
-      "cumulative_return": 154.0
+      "cumulative_return": 127.07
     },
     {
       "date": "2026-11-23",
-      "cumulative_return": 149.91
+      "cumulative_return": 123.41
     },
     {
       "date": "2026-11-24",
-      "cumulative_return": 148.21
+      "cumulative_return": 121.89
     },
     {
       "date": "2026-11-25",
-      "cumulative_return": 152.75
+      "cumulative_return": 125.95
     },
     {
       "date": "2026-11-26",
-      "cumulative_return": 154.7
+      "cumulative_return": 127.69
     },
     {
       "date": "2026-11-27",
-      "cumulative_return": 168.71
+      "cumulative_return": 140.21
     },
     {
       "date": "2026-11-30",
-      "cumulative_return": 181.93
+      "cumulative_return": 152.03
     },
     {
       "date": "2026-12-01",
-      "cumulative_return": 200.54
+      "cumulative_return": 168.67
     },
     {
       "date": "2026-12-02",
-      "cumulative_return": 200.63
+      "cumulative_return": 168.75
     },
     {
       "date": "2026-12-03",
-      "cumulative_return": 253.87
+      "cumulative_return": 216.34
     },
     {
       "date": "2026-12-04",
-      "cumulative_return": 295.02
+      "cumulative_return": 253.13
+    },
+    {
+      "date": "2026-12-07",
+      "cumulative_return": 312.32
     }
   ]
 }
