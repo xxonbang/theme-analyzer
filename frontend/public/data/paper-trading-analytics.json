@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-08 15:44:41",
+  "generated_at": "2026-12-09 15:44:05",
   "period": {
     "start": "2026-11-09",
-    "end": "2026-12-08",
-    "trading_days": 22
+    "end": "2026-12-09",
+    "trading_days": 23
   },
   "overall": {
-    "cumulative_return": 437.5,
-    "cumulative_high_return": 945.08,
-    "avg_daily_return": 8.19,
-    "volatility": 7.6,
-    "sharpe_ratio": 1.08,
+    "cumulative_return": 581.01,
+    "cumulative_high_return": 1246.27,
+    "avg_daily_return": 8.99,
+    "volatility": 8.37,
+    "sharpe_ratio": 1.07,
     "max_drawdown": 2.28,
-    "win_rate": 86.4,
-    "win_days": 19,
+    "win_rate": 87.0,
+    "win_days": 20,
     "loss_days": 3,
     "flat_days": 0,
-    "avg_win": 9.61,
+    "avg_win": 10.47,
     "avg_loss": -0.82,
-    "profit_loss_ratio": 11.72,
-    "max_win_streak": 10,
+    "profit_loss_ratio": 12.77,
+    "max_win_streak": 11,
     "max_loss_streak": 2,
     "best_day": {
       "date": "2026-12-08",
@@ -31,44 +31,44 @@
     }
   },
   "recent_5d": {
-    "avg_return": 15.3,
+    "avg_return": 20.63,
     "win_rate": 100.0
   },
   "theme_performance": [
     {
       "theme": "AI/소프트웨어",
-      "count": 22,
-      "win_rate": 90.9,
-      "avg_return": 33.2,
-      "total_return": 730.51
+      "count": 23,
+      "win_rate": 91.3,
+      "avg_return": 36.63,
+      "total_return": 842.46
     },
     {
       "theme": "2차전지/전력설비",
-      "count": 24,
-      "win_rate": 62.5,
-      "avg_return": 5.85,
-      "total_return": 140.46
+      "count": 25,
+      "win_rate": 64.0,
+      "avg_return": 5.64,
+      "total_return": 141.01
     },
     {
       "theme": "바이오/제약",
-      "count": 44,
-      "win_rate": 52.3,
-      "avg_return": 1.0,
-      "total_return": 43.97
+      "count": 46,
+      "win_rate": 54.3,
+      "avg_return": 1.09,
+      "total_return": 50.29
     }
   ],
   "market_performance": [
     {
       "market": "KOSDAQ",
-      "count": 22,
-      "win_rate": 90.9,
-      "avg_return": 33.2
+      "count": 23,
+      "win_rate": 91.3,
+      "avg_return": 36.63
     },
     {
       "market": "KOSPI",
-      "count": 68,
-      "win_rate": 55.9,
-      "avg_return": 2.71
+      "count": 71,
+      "win_rate": 57.7,
+      "avg_return": 2.69
     }
   ],
   "cumulative_series": [
@@ -159,6 +159,10 @@
     {
       "date": "2026-12-08",
       "cumulative_return": 437.5
+    },
+    {
+      "date": "2026-12-09",
+      "cumulative_return": 581.01
     }
   ]
 }
