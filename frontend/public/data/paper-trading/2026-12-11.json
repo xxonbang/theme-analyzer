@@ -1,0 +1,275 @@
+{
+  "trade_date": "2026-12-11",
+  "morning_timestamp": "2026-12-11 09:33:01",
+  "collected_at": "2026-12-11 15:43:31",
+  "price_snapshots": [
+    {
+      "timestamp": "2026-12-11 09:33:01",
+      "prices": {
+        "067290": 2335,
+        "019170": 8180,
+        "024840": 4485,
+        "443670": 4435
+      },
+      "leader_stocks": [
+        {
+          "code": "067290",
+          "name": "JW신약",
+          "theme": "바이오/제약"
+        },
+        {
+          "code": "019170",
+          "name": "신풍제약",
+          "theme": "바이오/제약"
+        },
+        {
+          "code": "066970",
+          "name": "엘앤에프",
+          "theme": "2차전지/전력설비"
+        },
+        {
+          "code": "024840",
+          "name": "KBI메탈",
+          "theme": "2차전지/전력설비"
+        },
+        {
+          "code": "443670",
+          "name": "에스피소프트",
+          "theme": "AI/소프트웨어"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-11 10:03:02",
+      "prices": {
+        "067290": 2335,
+        "019170": 8150,
+        "024840": 4535,
+        "443670": 4435
+      },
+      "leader_stocks": [
+        {
+          "code": "067290",
+          "name": "JW신약",
+          "theme": "바이오/제약"
+        },
+        {
+          "code": "019170",
+          "name": "신풍제약",
+          "theme": "바이오/제약"
+        },
+        {
+          "code": "066970",
+          "name": "엘앤에프",
+          "theme": "2차전지/전력설비"
+        },
+        {
+          "code": "024840",
+          "name": "KBI메탈",
+          "theme": "2차전지/전력설비"
+        },
+        {
+          "code": "443670",
+          "name": "에스피소프트",
+          "theme": "AI/소프트웨어"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-11 12:02:20",
+      "prices": {
+        "067290": 2345,
+        "019170": 8110,
+        "024840": 4435,
+        "443670": 4435
+      },
+      "leader_stocks": [
+        {
+          "code": "067290",
+          "name": "JW신약",
+          "theme": "바이오/제약"
+        },
+        {
+          "code": "019170",
+          "name": "신풍제약",
+          "theme": "바이오/제약"
+        },
+        {
+          "code": "066970",
+          "name": "엘앤에프",
+          "theme": "2차전지/전력설비"
+        },
+        {
+          "code": "024840",
+          "name": "KBI메탈",
+          "theme": "2차전지/전력설비"
+        },
+        {
+          "code": "443670",
+          "name": "에스피소프트",
+          "theme": "AI/소프트웨어"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-11 13:26:54",
+      "prices": {
+        "067290": 2355,
+        "019170": 8120,
+        "024840": 4430,
+        "443670": 4435
+      },
+      "leader_stocks": [
+        {
+          "code": "067290",
+          "name": "JW신약",
+          "theme": "바이오/제약"
+        },
+        {
+          "code": "019170",
+          "name": "신풍제약",
+          "theme": "바이오/제약"
+        },
+        {
+          "code": "066970",
+          "name": "엘앤에프",
+          "theme": "2차전지/전력설비"
+        },
+        {
+          "code": "024840",
+          "name": "KBI메탈",
+          "theme": "2차전지/전력설비"
+        },
+        {
+          "code": "443670",
+          "name": "에스피소프트",
+          "theme": "AI/소프트웨어"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-11 14:37:03",
+      "prices": {
+        "067290": 2325,
+        "019170": 8080,
+        "024840": 4425,
+        "443670": 4435
+      },
+      "leader_stocks": [
+        {
+          "code": "067290",
+          "name": "JW신약",
+          "theme": "바이오/제약"
+        },
+        {
+          "code": "019170",
+          "name": "신풍제약",
+          "theme": "바이오/제약"
+        },
+        {
+          "code": "066970",
+          "name": "엘앤에프",
+          "theme": "2차전지/전력설비"
+        },
+        {
+          "code": "024840",
+          "name": "KBI메탈",
+          "theme": "2차전지/전력설비"
+        },
+        {
+          "code": "443670",
+          "name": "에스피소프트",
+          "theme": "AI/소프트웨어"
+        }
+      ]
+    }
+  ],
+  "stocks": [
+    {
+      "code": "067290",
+      "name": "JW신약",
+      "theme": "바이오/제약",
+      "market": "KOSPI",
+      "buy_price": 2335,
+      "close_price": 2300,
+      "profit_rate": -1.5,
+      "profit_amount": -35,
+      "high_price": 2420,
+      "high_time": "09:54",
+      "high_profit_rate": 3.64,
+      "high_profit_amount": 85,
+      "low_price": 2300,
+      "low_profit_rate": -1.5,
+      "low_profit_amount": -35,
+      "low_time": "15:19"
+    },
+    {
+      "code": "019170",
+      "name": "신풍제약",
+      "theme": "바이오/제약",
+      "market": "KOSPI",
+      "buy_price": 8180,
+      "close_price": 8030,
+      "profit_rate": -1.83,
+      "profit_amount": -150,
+      "high_price": 8200,
+      "high_time": "10:25",
+      "high_profit_rate": 0.24,
+      "high_profit_amount": 20,
+      "low_price": 8040,
+      "low_profit_rate": -1.71,
+      "low_profit_amount": -140,
+      "low_time": "15:14"
+    },
+    {
+      "code": "024840",
+      "name": "KBI메탈",
+      "theme": "2차전지/전력설비",
+      "market": "KOSPI",
+      "buy_price": 4485,
+      "close_price": 4390,
+      "profit_rate": -2.12,
+      "profit_amount": -95,
+      "high_price": 4550,
+      "high_time": "09:57",
+      "high_profit_rate": 1.45,
+      "high_profit_amount": 65,
+      "low_price": 4370,
+      "low_profit_rate": -2.56,
+      "low_profit_amount": -115,
+      "low_time": "09:06"
+    },
+    {
+      "code": "443670",
+      "name": "에스피소프트",
+      "theme": "AI/소프트웨어",
+      "market": "KOSDAQ",
+      "buy_price": 4435,
+      "close_price": 7850,
+      "profit_rate": 77.0,
+      "profit_amount": 3415,
+      "high_price": 8760,
+      "high_time": "09:34",
+      "high_profit_rate": 97.52,
+      "high_profit_amount": 4325,
+      "low_price": 7780,
+      "low_profit_rate": 75.42,
+      "low_profit_amount": 3345,
+      "low_time": "14:49"
+    }
+  ],
+  "summary": {
+    "total_stocks": 4,
+    "profit_stocks": 1,
+    "loss_stocks": 3,
+    "total_invested": 19435,
+    "total_value": 22570,
+    "total_profit": 3135,
+    "total_profit_rate": 16.13,
+    "high_total_value": 23930,
+    "high_total_profit": 4495,
+    "high_total_profit_rate": 23.13,
+    "high_profit_stocks": 4,
+    "high_loss_stocks": 0
+  }
+}
